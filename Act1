@@ -1,0 +1,38 @@
+using System;
+
+namespace AccountManagement
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            
+            Console.WriteLine("--- USER LOGIN PORTAL ---");
+
+            
+            string accountID = "admin_user";
+            string accountKey = "1234567";
+
+            
+            Console.Write("Enter Account ID: ");
+            string idInput = Console.ReadLine();
+
+            Console.Write("Enter Account Key: ");
+            string keyInput = Console.ReadLine();
+
+            
+            if (idInput == accountID && keyInput == accountKey)
+            {
+                Console.WriteLine("\nAccess Authorized. Welcome to the system.");
+            }
+            else
+            {
+                Console.WriteLine("\nAccess Denied. Please check your credentials.");
+            }
+
+            
+            Console.WriteLine("\n[Press any key to exit]");
+            Console.ReadKey();
+        }
+    }
+}
