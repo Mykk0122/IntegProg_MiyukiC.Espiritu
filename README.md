@@ -1,2 +1,2 @@
-# IntegProg_MiyukiC.Espiritu
+# IntegProg
 Bsit2-2
